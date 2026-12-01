@@ -26,7 +26,7 @@ jobs:
         run: ./scripts/build.ps1
       - name: Package
         run: ./scripts/package.ps1
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: agentsketch-windows
           path: |
@@ -50,7 +50,7 @@ jobs:
         run: ./scripts/build.sh --arch universal
       - name: Package app bundle
         run: ./scripts/package-macos.sh
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: agentsketch-macos
           path: |
